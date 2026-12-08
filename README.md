@@ -1,9 +1,10 @@
+
 <h1 align="center">Hi, I'm Leo 👋</h1>
 
 <p align="center">
-  <b>Computer Engineering student @ CUCEI · Universidad de Guadalajara</b><br/>
-  Full-stack developer — React · Next.js · Tauri · Rust · Supabase<br/>
-  I build software that ends up in production, not in a folder.
+  <b>Computer Engineering · Full-stack Developer</b><br/>
+  Building real-world software, AI-powered solutions, and automation tools.<br/>
+  CUCEI · Universidad de Guadalajara · Mexico
 </p>
 
 <p align="center">
@@ -16,53 +17,144 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><a href="https://github.com/Leoglez10/app-prestamos-p15"><img src="assets/app-prestamos-p15.jpg" alt="App Préstamos P15 home screen"/></a><br/><sub><b>app-prestamos-p15</b> · equipment lending in production</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/Leoglez10/finanzas"><img src="assets/finanzas.jpg" alt="Finanzas macOS dashboard with sample data"/></a><br/><sub><b>finanzas</b> · native macOS app + MCP server</sub></td>
-    <td align="center" width="33%"><a href="https://github.com/Leoglez10/code-kingdoms"><img src="assets/code-kingdoms.jpg" alt="Code Kingdoms pixel-art overworld"/></a><br/><sub><b>code-kingdoms</b> · pixel-art game to learn to code</sub></td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Leoglez10/nubi">
+        <img src="https://raw.githubusercontent.com/Leoglez10/nubi/main/docs/screenshots/inicio.png" alt="Nubi"/>
+      </a>
+      <br/>
+      <sub><b>Nubi</b> · Interactive AWS learning platform</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Leoglez10/app-prestamos-p15">
+        <img src="assets/app-prestamos-p15.jpg" alt="App Préstamos P15"/>
+      </a>
+      <br/>
+      <sub><b>Préstamos P15</b> · Production software</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/Leoglez10/finanzas">
+        <img src="assets/finanzas.jpg" alt="Finanzas macOS"/>
+      </a>
+      <br/>
+      <sub><b>Finanzas</b> · Native macOS app + MCP</sub>
+    </td>
   </tr>
 </table>
 
-## 🚀 What I've shipped
+## About me
 
-| Project | What it does | Impact | Stack |
+I'm a Computer Engineering student and full-stack developer interested in software engineering, applied AI, cloud computing, and open source.
+
+I build web, desktop, and mobile applications with a focus on practical solutions, system integration, automation, and real-world impact.
+
+## Featured projects
+
+| Project | Description | Impact & Features | Stack |
 | --- | --- | --- | --- |
-| [app-prestamos-p15](https://github.com/Leoglez10/app-prestamos-p15) | Desktop inventory & equipment-lending system for Preparatoria 15 (UdeG) | **100+ teachers**, **1,000+ devices**, automated PDF reports | Tauri · React · TypeScript · SQLite |
-| [Tae-Foto-P15](https://github.com/Leoglez10/Tae-Foto-P15) | Fully offline desktop app for photo & A/V equipment lending | **~120 students** across 4 groups, zero internet required | Tauri · Rust · SQLite |
-| [socioeconomic-report-generator](https://github.com/Leoglez10/socioeconomic-report-generator) | Web platform that turns socioeconomic study intake into branded PDF reports for an HR company | **80%+ faster** per client vs. the manual process, 10–30 clients/week; AI extraction and voice dictation | React · Vite · Node.js · Puppeteer · Firebase · Gemini · Docker |
-| [guanajuatonosune.org](https://guanajuatonosune.org) | Public web platform for the State of Guanajuato | Live in production, presented at official press conferences | React · forms + database |
-| [xignis-app](https://github.com/Leoglez10/xignis-app) | HR app for leave & absence requests: 4 roles, 2-level approval | Android/iOS build with CI, Vitest + Playwright | React · TypeScript · Capacitor · Supabase |
-| [finanzas](https://github.com/Leoglez10/finanzas) | Native macOS personal finance app: envelope budget, scheduled payments, bundled MCP server | AI assistants can read and log spending; fully local, no cloud | Swift · SwiftUI · SwiftData · MCP |
+| [Nubi](https://github.com/Leoglez10/nubi) | Cross-platform educational desktop application for learning AWS in Spanish | Guided lessons, interactive exercises, local AWS labs, no AWS account or cloud costs | Rust · Tauri · React · Docker · AWS CLI |
+| [agent-skills](https://github.com/Leoglez10/agent-skills) | Collection of reusable skills for AI coding agents | Software architecture, documentation, UI/UX, MCP integration and visual QA | Agent Skills · Markdown · MCP |
+| [app-prestamos-p15](https://github.com/Leoglez10/app-prestamos-p15) | Desktop inventory and equipment-lending system for Preparatoria 15 (UdeG) | **100+ teachers**, **1,000+ devices**, automated PDF reports | Tauri · React · TypeScript · SQLite |
+| [socioeconomic-report-generator](https://github.com/Leoglez10/socioeconomic-report-generator) | Web platform for generating socioeconomic study reports | **80%+ faster** per client, 10–30 clients/week, AI extraction and voice dictation | React · Node.js · Puppeteer · Firebase · Gemini · Docker |
+| [finanzas](https://github.com/Leoglez10/finanzas) | Native macOS personal finance application | Envelope budgeting, scheduled payments, local storage and integrated MCP server | Swift · SwiftUI · SwiftData · MCP |
+| [guanajuatonosune.org](https://guanajuatonosune.org) | Public web platform for the State of Guanajuato | Live in production, presented at official press conferences | React · Forms · Database |
+| [xignis-app](https://github.com/Leoglez10/xignis-app) | Cross-platform HR application for leave and absence requests | Four roles, two-level approval, Android/iOS builds and automated testing | React · TypeScript · Capacitor · Supabase |
+| [Tae-Foto-P15](https://github.com/Leoglez10/Tae-Foto-P15) | Offline desktop application for photo and A/V equipment lending | **~120 students** across four groups, no internet required | Tauri · Rust · SQLite |
 
-**Side projects** — [smart-home-local](https://github.com/Leoglez10/smart-home-local) (WiZ lights from the macOS menu bar, no cloud)
+## AI & Developer Tooling
 
-**Open source** — [PR #633](https://github.com/Louis-CFM/coucou/pull/633) to [coucou](https://github.com/Louis-CFM/coucou), a macOS notch companion for coding agents: Pi sessions in the notch and an OpenCode Go chat provider (in review)
+I'm interested in applied AI, agentic workflows, software architecture, and developer experience.
 
-## 🧰 Stack
+I develop reusable tools and workflows that integrate AI agents into software engineering, from architecture and documentation to implementation, testing, and quality assurance.
 
-**Frontend** — React · Next.js · TypeScript · Tailwind CSS · Vite · React Native (Expo)
-**Backend & data** — Node.js · Python · PHP · Supabase · Firebase · PostgreSQL · MySQL · SQLite
-**Desktop & mobile** — Swift · SwiftUI · SwiftData · Tauri · Rust · Capacitor
-**Infra & tooling** — Docker · Git · GitHub Actions · Vitest · Playwright · Linux
+### Agent Skills
 
-## 🤖 How I work
+A collection of reusable, LLM-first skills compatible with Claude Code, OpenCode, Codex, and other coding agents.
 
-I lean hard on AI coding agents: custom skills, workflows and end-to-end automations used to design architecture and ship faster. I publish my skills as [agent-skills](https://github.com/Leoglez10/agent-skills), an LLM-first `SKILL.md` collection for Claude Code, OpenCode and Codex. I also come from hands-on hardware and software debugging, which is where I learned to read systems end-to-end instead of guessing.
+- Software architecture and project planning.
+- Repository analysis and technical documentation.
+- Desktop application development.
+- UI/UX design systems.
+- Model Context Protocol (MCP) integration.
+- Automated visual QA and validation.
 
-## 📌 Currently
+<a href="https://github.com/Leoglez10/agent-skills">Repository</a> ·
+<a href="https://leoglez10.github.io/agent-skills/">Skills Catalog</a>
 
-- Final year of Computer Engineering @ CUCEI (UdeG)
-- Independent full-stack developer collaborating with **Nexplea** on projects (not an employee)
-- **Open to internships and junior full-stack roles** — Guadalajara or remote
+### Nubi — Learn AWS by doing
 
-## 🐍 Contributions
+A local-first educational platform that combines guided lessons, interactive exercises, and practical cloud labs through a local AWS emulator.
+
+- Available for macOS, Windows, and Linux.
+- Integrated AWS CLI terminal.
+- Interactive lessons and hands-on labs.
+- Local progress tracking.
+- No AWS account or cloud billing required.
+
+<a href="https://github.com/Leoglez10/nubi">Repository</a> ·
+<a href="https://leoglez10.github.io/nubi/">Website</a> ·
+<a href="https://github.com/Leoglez10/nubi/releases">Downloads</a>
+
+## Technical Stack
+
+**Languages**  
+TypeScript · JavaScript · Python · Rust · Swift · PHP · SQL
+
+**Frontend**  
+React · Next.js · Tailwind CSS · Vite · React Native · Expo
+
+**Backend & Databases**  
+Node.js · Supabase · Firebase · PostgreSQL · MySQL · SQLite
+
+**Desktop & Mobile**  
+Tauri · SwiftUI · SwiftData · Capacitor
+
+**Cloud & Infrastructure**  
+AWS · Docker · Linux · Git · GitHub Actions
+
+**AI & Automation**  
+MCP · Agent Skills · LLM Integrations · Agentic Workflows
+
+**Testing & Quality**  
+Vitest · Playwright · Visual QA · CI/CD
+
+## Engineering approach
+
+- Build software around real problems and user needs.
+- Design maintainable and reusable architectures.
+- Integrate AI where it provides measurable value.
+- Validate implementations through testing and debugging.
+- Prioritize local-first solutions when appropriate.
+- Document systems to make them easier to maintain and extend.
+
+## Currently
+
+- Completing my Computer Engineering degree at CUCEI (UdeG).
+- Collaborating with Nexplea as an independent developer.
+- Developing open-source projects and developer tools.
+- Exploring applied AI, cloud computing, and software architecture.
+- **Open to internships and junior software engineering roles.**
+
+Guadalajara, Mexico · Open to remote opportunities.
+
+## Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leoglez10/Leoglez10/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Leoglez10/Leoglez10/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated snake crossing Leo's GitHub contribution calendar" src="https://raw.githubusercontent.com/Leoglez10/Leoglez10/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Leoglez10/Leoglez10/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Leoglez10/Leoglez10/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub contribution animation" src="https://raw.githubusercontent.com/Leoglez10/Leoglez10/output/github-contribution-grid-snake.svg"/>
 </picture>
-
 
 ---
 
-<p align="center"><sub>ES · Estudiante de Ingeniería en Computación en CUCEI (UdeG) y desarrollador full-stack en Guadalajara. Construyo aplicaciones web y de escritorio que ya están en producción para escuelas, empresas y gobierno.</sub></p>
+<p align="center">
+  <sub>
+    Computer Engineering · Software Engineering · Applied AI · Open Source
+  </sub>
+</p>
+
+<p align="center">
+  <sub>
+    ES · Estudiante de Ingeniería en Computación en CUCEI (UdeG).
+    Desarrollo software, herramientas de inteligencia artificial y soluciones de automatización.
+  </sub>
+</p>
