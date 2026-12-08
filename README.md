@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-  <a href="https://leonardogonzalezcv.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/leonardo-glez-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:leoeligr10@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Open%20to%20internships%20%26%20junior%20roles-16A34A?style=for-the-badge" alt="Open to internships & junior roles"/>
+  <a href="https://leonardogonzalezcv.netlify.app/"><img src="assets/badges/portfolio-7c3aed.svg" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/leonardo-glez-dev/"><img src="assets/badges/linkedin-0a66c2.svg" alt="LinkedIn"/></a>
+  <a href="mailto:leoeligr10@gmail.com"><img src="assets/badges/email-ea4335.svg" alt="Email"/></a>
+  <img src="assets/badges/open-to-internships-junior-roles-16a34a.svg" alt="Open to internships & junior roles"/>
 </p>
 
 ---
@@ -51,13 +51,13 @@ I build web, desktop, and mobile applications with a focus on practical solution
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Leoglez10/nubi">Nubi</a></h3>
       <p>Cross-platform desktop app for learning AWS in Spanish, with local labs.</p>
-      <p><img src="https://img.shields.io/badge/No%20AWS%20account-7C3AED?style=flat-square" alt="No AWS account"/> <img src="https://img.shields.io/badge/No%20cloud%20costs-0891B2?style=flat-square" alt="No cloud costs"/></p>
+      <p><img src="assets/badges/no-aws-account-7c3aed.svg" alt="No AWS account"/> <img src="assets/badges/no-cloud-costs-0891b2.svg" alt="No cloud costs"/></p>
       <sub>Rust · Tauri · React · Docker · AWS CLI</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Leoglez10/agent-skills">agent-skills</a></h3>
       <p>Reusable skills for AI coding agents: architecture, documentation, UI/UX, MCP and visual QA.</p>
-      <p><img src="https://img.shields.io/badge/Claude%20Code-7C3AED?style=flat-square" alt="Claude Code"/> <img src="https://img.shields.io/badge/OpenCode-0891B2?style=flat-square" alt="OpenCode"/> <img src="https://img.shields.io/badge/Codex-4F46E5?style=flat-square" alt="Codex"/></p>
+      <p><img src="assets/badges/claude-code-7c3aed.svg" alt="Claude Code"/> <img src="assets/badges/opencode-0891b2.svg" alt="OpenCode"/> <img src="assets/badges/codex-4f46e5.svg" alt="Codex"/></p>
       <sub>Agent Skills · Markdown · MCP</sub>
     </td>
   </tr>
@@ -65,13 +65,13 @@ I build web, desktop, and mobile applications with a focus on practical solution
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Leoglez10/app-prestamos-p15">app-prestamos-p15</a></h3>
       <p>Inventory and equipment-lending system for Preparatoria 15 (UdeG), with automated PDF reports.</p>
-      <p><img src="https://img.shields.io/badge/100%2B%20teachers-7C3AED?style=flat-square" alt="100+ teachers"/> <img src="https://img.shields.io/badge/1%2C000%2B%20devices-0891B2?style=flat-square" alt="1,000+ devices"/></p>
+      <p><img src="assets/badges/100plus-teachers-7c3aed.svg" alt="100+ teachers"/> <img src="assets/badges/1-000plus-devices-0891b2.svg" alt="1,000+ devices"/></p>
       <sub>Tauri · React · TypeScript · SQLite</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Leoglez10/socioeconomic-report-generator">socioeconomic-report-generator</a></h3>
       <p>Generates socioeconomic study reports, with AI extraction and voice dictation.</p>
-      <p><img src="https://img.shields.io/badge/80%25%2B%20faster-7C3AED?style=flat-square" alt="80%+ faster"/> <img src="https://img.shields.io/badge/10%E2%80%9330%20clients%2Fweek-0891B2?style=flat-square" alt="10–30 clients/week"/></p>
+      <p><img src="assets/badges/80pctplus-faster-7c3aed.svg" alt="80%+ faster"/> <img src="assets/badges/10-30-clients-week-0891b2.svg" alt="10–30 clients/week"/></p>
       <sub>React · Node.js · Puppeteer · Firebase · Gemini · Docker</sub>
     </td>
   </tr>
@@ -79,13 +79,13 @@ I build web, desktop, and mobile applications with a focus on practical solution
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Leoglez10/finanzas">finanzas</a></h3>
       <p>Native macOS finance app: envelope budgeting, scheduled payments and integrated MCP server.</p>
-      <p><img src="https://img.shields.io/badge/Local%20storage-7C3AED?style=flat-square" alt="Local storage"/> <img src="https://img.shields.io/badge/MCP-0891B2?style=flat-square" alt="MCP"/></p>
+      <p><img src="assets/badges/local-storage-7c3aed.svg" alt="Local storage"/> <img src="assets/badges/mcp-0891b2.svg" alt="MCP"/></p>
       <sub>Swift · SwiftUI · SwiftData · MCP</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://guanajuatonosune.org">guanajuatonosune.org</a></h3>
       <p>Public web platform for the State of Guanajuato, presented at official press conferences.</p>
-      <p><img src="https://img.shields.io/badge/Live%20in%20production-7C3AED?style=flat-square" alt="Live in production"/></p>
+      <p><img src="assets/badges/live-in-production-7c3aed.svg" alt="Live in production"/></p>
       <sub>React · Forms · Database</sub>
     </td>
   </tr>
@@ -93,13 +93,13 @@ I build web, desktop, and mobile applications with a focus on practical solution
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Leoglez10/xignis-app">xignis-app</a></h3>
       <p>HR app for leave and absence requests: four roles, two-level approval, automated testing.</p>
-      <p><img src="https://img.shields.io/badge/Android-7C3AED?style=flat-square" alt="Android"/> <img src="https://img.shields.io/badge/iOS-0891B2?style=flat-square" alt="iOS"/></p>
+      <p><img src="assets/badges/android-7c3aed.svg" alt="Android"/> <img src="assets/badges/ios-0891b2.svg" alt="iOS"/></p>
       <sub>React · TypeScript · Capacitor · Supabase</sub>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Leoglez10/Tae-Foto-P15">Tae-Foto-P15</a></h3>
       <p>Offline desktop app for photo and A/V equipment lending across four groups.</p>
-      <p><img src="https://img.shields.io/badge/~120%20students-7C3AED?style=flat-square" alt="~120 students"/> <img src="https://img.shields.io/badge/100%25%20offline-0891B2?style=flat-square" alt="100% offline"/></p>
+      <p><img src="assets/badges/120-students-7c3aed.svg" alt="~120 students"/> <img src="assets/badges/100pct-offline-0891b2.svg" alt="100% offline"/></p>
       <sub>Tauri · Rust · SQLite</sub>
     </td>
   </tr>
@@ -148,7 +148,7 @@ A local-first educational platform that combines guided lessons, interactive exe
   <tr><td><b>Desktop & Mobile</b></td><td><img src="https://skillicons.dev/icons?i=tauri" height="40" alt="Desktop & Mobile: tauri"/><br/><sub>SwiftUI · SwiftData · Capacitor</sub></td></tr>
   <tr><td><b>Cloud & Infrastructure</b></td><td><img src="https://skillicons.dev/icons?i=aws,docker,linux,git,githubactions" height="40" alt="Cloud & Infrastructure: aws, docker, linux, git, githubactions"/></td></tr>
   <tr><td><b>Testing & Quality</b></td><td><img src="https://skillicons.dev/icons?i=vitest" height="40" alt="Testing & Quality: vitest"/><br/><sub>Playwright · Visual QA · CI/CD</sub></td></tr>
-  <tr><td><b>AI & Automation</b></td><td><img src="https://img.shields.io/badge/MCP-4F46E5?style=flat-square" alt="MCP"/> <img src="https://img.shields.io/badge/Agent%20Skills-4F46E5?style=flat-square" alt="Agent Skills"/> <img src="https://img.shields.io/badge/LLM%20Integrations-4F46E5?style=flat-square" alt="LLM Integrations"/> <img src="https://img.shields.io/badge/Agentic%20Workflows-4F46E5?style=flat-square" alt="Agentic Workflows"/></td></tr>
+  <tr><td><b>AI & Automation</b></td><td><img src="assets/badges/mcp-4f46e5.svg" alt="MCP"/> <img src="assets/badges/agent-skills-4f46e5.svg" alt="Agent Skills"/> <img src="assets/badges/llm-integrations-4f46e5.svg" alt="LLM Integrations"/> <img src="assets/badges/agentic-workflows-4f46e5.svg" alt="Agentic Workflows"/></td></tr>
 </table>
 
 ## Engineering approach
