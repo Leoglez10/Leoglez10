@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/><stop offset=".55" stop-color="#312e81"/><stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .w{animation:drift 12s ease-in-out infinite alternate}
+    .w2{animation-duration:18s;animation-direction:alternate-reverse}
+    .c{animation:blink 1s steps(1) infinite}
+    @keyframes drift{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.w,.c{animation:none}}
+  </style>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <path class="w" fill="#a78bfa" opacity=".18" d="M0 250Q175 200 350 250T700 250T1050 250T1400 250V320H0Z"/>
+    <path class="w w2" fill="#22d3ee" opacity=".18" d="M0 270Q175 320 350 270T700 270T1050 270T1400 270V320H0Z"/>
+    <g fill="#fff">
+      <text x="80" y="100" font-size="26" fill="#67e8f9" font-family="ui-monospace,Menlo,monospace">&gt; whoami<tspan class="c">_</tspan></text>
+      <text x="76" y="170" font-size="62" font-weight="700">Leonardo González</text>
+      <text x="80" y="214" font-size="27" fill="#c7d2fe">Computer Engineering @ CUCEI (UdeG) · Full-stack developer</text>
+      <text x="80" y="254" font-size="22" opacity=".8">Building real-world software, AI-powered solutions, and automation tools.</text>
+    </g>
+  </g>
+</svg>
